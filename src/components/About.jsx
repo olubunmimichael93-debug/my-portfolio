@@ -1,83 +1,20 @@
-import { useTheme } from '../context/ThemeContext'
-
-function About() {
-  const { darkMode } = useTheme()
-  
-  const skills = [
-    'React.js', 'Node.js', 'Express.js', 'MongoDB',
-    'JavaScript (ES6+)', 'HTML5 & CSS3', 'Tailwind CSS', 'Git & GitHub'
-  ]
-
+export default function About() {
   return (
-    <section id="about" style={{
-      padding: '80px 20px',
-      background: darkMode ? '#0f172a' : '#f8fafc',
-      transition: 'background 0.3s ease'
-    }}>
-      <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
-        <h2 style={{ 
-          textAlign: 'center', 
-          fontSize: 'clamp(28px, 6vw, 36px)', 
-          marginBottom: '40px',
-          color: darkMode ? 'white' : '#1e293b'
-        }}>
-          About Me
-        </h2>
-        
-        <div style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
-          gap: '40px'
-        }}>
+    <section className="section" id="about">
+      <div className="container">
+        <div className="about-grid">
           <div>
-            <p style={{ 
-              marginBottom: '20px', 
-              lineHeight: '1.8', 
-              color: darkMode ? '#cbd5e1' : '#475569'
-            }}>
-              I'm a passionate Full Stack Web Developer with experience in building modern web applications.
-              I love creating elegant solutions to complex problems and staying up-to-date with the latest technologies.
-            </p>
-            <p style={{ 
-              lineHeight: '1.8', 
-              color: darkMode ? '#cbd5e1' : '#475569'
-            }}>
-              When I'm not coding, you can find me exploring new technologies, contributing to open source,
-              or enjoying a good cup of coffee.
-            </p>
+            <p className="eyebrow">About Nexora</p>
+            <h2>A technology company built around your goals.</h2>
+            <p className="lead">SOG Nexora Technologies Limited is a technology and digital solutions company focused on building functional, thoughtful and modern digital products. We work with businesses, brands, startups and individuals to design and build the tools they need to operate and grow online.</p>
           </div>
-          
-          <div>
-            <h3 style={{ 
-              fontSize: '24px', 
-              marginBottom: '20px',
-              color: darkMode ? 'white' : '#1e293b'
-            }}>
-              Skills & Technologies
-            </h3>
-            <div style={{
-              display: 'flex',
-              flexWrap: 'wrap',
-              gap: '10px'
-            }}>
-              {skills.map((skill, index) => (
-                <span key={index} style={{
-                  padding: '8px 16px',
-                  background: darkMode ? 'rgba(165, 180, 252, 0.1)' : '#f1f5f9',
-                  border: `1px solid ${darkMode ? 'rgba(165, 180, 252, 0.2)' : '#e2e8f0'}`,
-                  borderRadius: '20px',
-                  color: '#ff6600',
-                  fontSize: '14px'
-                }}>
-                  {skill}
-                </span>
-              ))}
-            </div>
+          <div className="about-points">
+            <div className="about-point"><span className="dot">1</span><div><h4>Purpose-built solutions</h4><p>We build around your actual requirements, not templates.</p></div></div>
+            <div className="about-point"><span className="dot">2</span><div><h4>Modern, reliable technology</h4><p>Clean code, modern stacks and performance that holds up.</p></div></div>
+            <div className="about-point"><span className="dot">3</span><div><h4>Clear communication</h4><p>Straightforward collaboration from brief to delivery.</p></div></div>
           </div>
         </div>
       </div>
     </section>
-  )
+  );
 }
-
-export default About

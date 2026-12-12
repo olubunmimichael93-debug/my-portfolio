@@ -1,29 +1,25 @@
-import { BrowserRouter as Router } from 'react-router-dom'
-import { ThemeProvider } from './context/ThemeContext'
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import About from './components/About'
-import Projects from './components/Projects'
-import Resume from './components/Resume'
-import Contact from './components/Contact'
-import Footer from './components/Footer'
-import SocialBar from './components/SocialBar'
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import About from "./components/About";
+import Services from "./components/Services";
+import Process from "./components/Process";
+import WhyUs from "./components/WhyUs";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
-function App() {
+export default function App() {
   return (
-    <ThemeProvider>
-      <Router>
-        <Navbar />
+    <>
+      <Navbar />
+      <main>
         <Hero />
         <About />
-        <Projects />
-        <Resume />
+        <Services />
+        <Process />
+        <WhyUs />
         <Contact />
-        <Footer />
-        <SocialBar />
-      </Router>
-    </ThemeProvider>
-  )
+      </main>
+      <Footer />
+    </>
+  );
 }
-
-export default App
