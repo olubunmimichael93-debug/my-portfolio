@@ -2,12 +2,12 @@ export default function Contact() {
   return (
     <section className="section contact" id="contact">
       <div className="container">
-        <p className="eyebrow">Let's Work Together</p>
-        <h2>Start a project with Nexora.</h2>
         <div className="contact-card">
           <div>
             <h2>Tell us what you're building.</h2>
-            <p className="lead">Whether it's a website, software, SEO, advertising, video or branding — send us a message and we'll get back to you.</p>
+            <p className="lead" style={{ marginTop: "16px" }}>
+              Whether it's a website, software, SEO, advertising, video or branding — send us a message and we'll get back to you.
+            </p>
             <div className="contact-methods">
               <a href="mailto:hello@sognexora.com"><span className="ci">&#9993;</span> hello@sognexora.com</a>
               <a href="tel:+2347040564333"><span className="ci">&#9742;</span> +234 704 056 4333</a>
